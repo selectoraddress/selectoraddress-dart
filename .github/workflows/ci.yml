@@ -1,0 +1,19 @@
+name: Analyse
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  dart:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    container: dart:stable
+    steps:
+      - uses: actions/checkout@v5
+      - run: dart pub get
+      - run: dart format --output=none --set-exit-if-changed lib
+      - run: dart analyze --fatal-infos

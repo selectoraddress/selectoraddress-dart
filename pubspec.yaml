@@ -1,0 +1,13 @@
+name: selectoraddress
+description: Client Dart et Flutter pour l'API d'adressage hiérarchique SelectorAddress.
+version: 1.0.0
+repository: https://github.com/selectoraddress/selectoraddress-dart
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  http: ^1.2.0
+
+dev_dependencies:
+  lints: ^5.0.0
